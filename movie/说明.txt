@@ -1,6 +1,6 @@
 映匣 · 影视（movie）
 ================================================
-生成时间：2026-12-18 09:31
+生成时间：2026-12-22 10:16
 点播源数量：4　直播列表：0　已隐藏：3
 
 一、订阅地址
@@ -25,7 +25,7 @@
 
 已隐藏（自动检测失败，下次检测通过自动恢复显示）
 ------------------------------------------------
-  - 茶杯狐（chabeihu.yxpy）：media all 3 lines failed: 蝴蝶专线: media URL returned HTTP 404; 线路2: media URL returned HTTP 403; 相关推荐: media URL returned HTTP 403
+  - 茶杯狐（chabeihu.yxpy）：media all 3 lines failed: 蝴蝶专线: media URL returned HTTP 403; 线路2: media URL returned HTTP 404; 相关推荐: media URL returned HTTP 403
   - 暴风资源18（baofeng18.yxpy）：media media URL returned HTTP 404
   - 4K-AV（4kav.yxpy）：home home/category empty; upstream network request failed: PY_HTTP_FAILED 4k-av.com HTTPSConnectionPool(host='4k-av.com', port=443): Max retries exceeded with url: /
 

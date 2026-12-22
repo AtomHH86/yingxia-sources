@@ -25,7 +25,7 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 
 | 分类 | 订阅地址 | 内容 |
 | --- | --- | --- |
-| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧、半糖直播18、9Sex、aman漫画，另含成人 IPTV 列表 |
+| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧、半糖直播18、9Sex、aman漫画、ASMRMoon，另含成人 IPTV 列表 |
 | 影视 | `https://atomhh86.github.io/yingxia-sources/movie/tvbox.json` | 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、如意资源 |
 | 动漫 | `https://atomhh86.github.io/yingxia-sources/anime/tvbox.json` | 稀饭、樱花、MX、MuteFun、哈密瓜、爱站动漫 |
 | 短剧 | `https://atomhh86.github.io/yingxia-sources/drama/tvbox.json` | 红果4K、红果弹幕版、短剧聚合八合一 |
@@ -104,14 +104,14 @@ yingxia-sources/
 
 | 分类 | 名称 | 失败阶段 | 原因 |
 | --- | --- | --- | --- |
-| Sup | SupJAV | media | media URL failed: avdb.stream27.com: ECONNRESET |
 | Sup | MissAV18 | all-empty | home/category empty and search found nothing (searchable=1) |
 | Sup | 9Sex | all-empty | home/category empty and search found nothing (searchable=1) |
 | Sup | aman漫画 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED aman3.org HTTPSConnectionPool(host='aman3.org', por |
-| 影视 | 茶杯狐 | media | all 3 lines failed: 蝴蝶专线: media URL returned HTTP 404; 线路2: media URL returned HTTP 403; 相关推荐: media URL returned HTTP 4 |
+| 影视 | 茶杯狐 | media | all 3 lines failed: 蝴蝶专线: media URL returned HTTP 403; 线路2: media URL returned HTTP 404; 相关推荐: media URL returned HTTP 4 |
 | 影视 | 暴风资源18 | media | media URL returned HTTP 404 |
 | 影视 | 4K-AV | home | home/category empty; upstream network request failed: PY_HTTP_FAILED 4k-av.com HTTPSConnectionPool(host='4k-av.com', por |
-| 动漫 | 樱花动漫 | media | media URL returned HTTP 404 |
+| 动漫 | MX动漫 | media | media URL returned HTTP 403 |
+| 动漫 | 哈密瓜动漫 | media | media URL returned HTTP 403 |
 | 小说 | 275听书 | media | media URL failed: audio.xmcdn.com: UND_ERR_SOCKET |
 | 小说 | 易听书 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED www.yitingshu.com HTTPSConnectionPool(host='www.yit |
 
