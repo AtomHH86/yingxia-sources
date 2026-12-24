@@ -40,6 +40,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "guanfang-juhe",
+      "name": "官方聚合",
+      "type": 3,
+      "api": "./guanfang-juhe.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [],

@@ -2,6 +2,16 @@
   "name": "映匣 · Sup",
   "sites": [
     {
+      "key": "supjav",
+      "name": "SupJAV",
+      "type": 3,
+      "api": "./supjav.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
       "key": "missav",
       "name": "MissAV",
       "type": 3,
@@ -42,16 +52,6 @@
       "ext": {}
     },
     {
-      "key": "bantang18",
-      "name": "半糖直播18",
-      "type": 3,
-      "api": "./bantang18.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
       "key": "asmrmoon",
       "name": "ASMRMoon",
       "type": 3,
@@ -66,6 +66,46 @@
       "name": "JavCosmos",
       "type": 3,
       "api": "./javcosmos.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "asmr-audio",
+      "name": "ASMR音声",
+      "type": 3,
+      "api": "./asmr-audio.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "twixive18",
+      "name": "TwiXive18",
+      "type": 3,
+      "api": "./twixive18.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "tangtoutiao18",
+      "name": "汤头条18",
+      "type": 3,
+      "api": "./tangtoutiao18.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "getav",
+      "name": "GetAV",
+      "type": 3,
+      "api": "./getav.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

@@ -80,6 +80,26 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "samoye-music",
+      "name": "萨摩耶音乐",
+      "type": 3,
+      "api": "./samoye-music.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "feiniao-music",
+      "name": "飞鸟音乐",
+      "type": 3,
+      "api": "./feiniao-music.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [],
