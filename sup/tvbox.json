@@ -12,16 +12,6 @@
       "ext": {}
     },
     {
-      "key": "missav",
-      "name": "MissAV",
-      "type": 3,
-      "api": "./missav.yxjs",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
       "key": "avjb18",
       "name": "AVJB18",
       "type": 3,
@@ -52,10 +42,10 @@
       "ext": {}
     },
     {
-      "key": "asmrmoon",
-      "name": "ASMRMoon",
+      "key": "bantang18",
+      "name": "半糖直播18",
       "type": 3,
-      "api": "./asmrmoon.yxpy",
+      "api": "./bantang18.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

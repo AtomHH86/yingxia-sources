@@ -12,6 +12,16 @@
       "ext": {}
     },
     {
+      "key": "mx",
+      "name": "MX动漫",
+      "type": 3,
+      "api": "./mx.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
       "key": "mutefun",
       "name": "MuteFun动漫",
       "type": 3,

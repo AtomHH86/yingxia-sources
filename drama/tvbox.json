@@ -2,16 +2,6 @@
   "name": "映匣 · 短剧",
   "sites": [
     {
-      "key": "hongguo",
-      "name": "红果_4K融合版",
-      "type": 3,
-      "api": "./hongguo.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
       "key": "hongguo-danmu",
       "name": "红果短剧·弹幕版",
       "type": 3,
@@ -26,16 +16,6 @@
       "name": "短剧·聚合八合一",
       "type": 3,
       "api": "./juhe8.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
-      "key": "hongguo-duanju",
-      "name": "红果短剧",
-      "type": 3,
-      "api": "./hongguo-duanju.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

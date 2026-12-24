@@ -1,6 +1,37 @@
 {
   "name": "映匣 · 小说",
-  "sites": [],
+  "sites": [
+    {
+      "key": "ximalaya",
+      "name": "喜马拉雅",
+      "type": 3,
+      "api": "./ximalaya.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "qingting",
+      "name": "蜻蜓FM",
+      "type": 3,
+      "api": "./qingting.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "kuwo-ting",
+      "name": "酷我畅听",
+      "type": 3,
+      "api": "./kuwo-ting.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ],
   "lives": [],
   "parses": [],
   "flags": [],

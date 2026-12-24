@@ -31,7 +31,7 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 | 短剧 | `https://atomhh86.github.io/yingxia-sources/drama/tvbox.json` | 红果4K、红果短剧、红果弹幕版、短剧聚合八合一 |
 | 音乐 | `https://atomhh86.github.io/yingxia-sources/music/tvbox.json` | 全网音乐、明明音乐、Spotify、网易云、酷狗、酷我、咪咕、聚合音乐、萨摩耶音乐、飞鸟音乐 |
 | 网盘 | `https://atomhh86.github.io/yingxia-sources/netdisk/tvbox.json` | 玩偶（夸克 / 115） |
-| 小说 | `https://atomhh86.github.io/yingxia-sources/novel/tvbox.json` | 275听书、易听书（有声书） |
+| 小说 | `https://atomhh86.github.io/yingxia-sources/novel/tvbox.json` | 275听书、易听书、喜马拉雅、蜻蜓FM、酷我畅听（有声书） |
 | 漫画 | `https://atomhh86.github.io/yingxia-sources/comic/tvbox.json` | 暂无，保留分类 |
 | 其他 | `https://atomhh86.github.io/yingxia-sources/misc/tvbox.json` | YouTube |
 
@@ -100,15 +100,18 @@ yingxia-sources/
 - 需要 Cookie / 登录的源（如玩偶）命令行无法代测，始终显示。
 - 检测走本机网络出口，可能受地区限制出现假失败；被隐藏的源可以在下次更新自动恢复，或临时用 `--skip-health` 沿用上次状态。
 
-本次检测隐藏（16 个）：
+本次检测隐藏（20 个）：
 
 | 分类 | 名称 | 失败阶段 | 原因 |
 | --- | --- | --- | --- |
+| Sup | MissAV | home | Error: 站点触发 Cloudflare 验证：阅读代理也没能取回页面。请换一个出口网络，或在源设置填写 cf_clearance Cookie 与对应 User-Agent（它会绑定 IP 并很快过期） |
 | Sup | MissAV18 | all-empty | home/category empty and search found nothing (searchable=1) |
-| Sup | 半糖直播18 | media | media URL returned HTTP 403 |
 | Sup | 9Sex | all-empty | home/category empty and search found nothing (searchable=1) |
 | Sup | aman漫画 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED aman3.org HTTPSConnectionPool(host='aman3.org', por |
+| Sup | ASMRMoon | play | no single http url: ""; plugin: 取播放地址失败 |
 | Sup | Twitter精选 | all-empty | home/category empty and search found nothing (searchable=1) |
+| 影视 | 全站聚合（优化版+全季连播） | media | media URL returned HTTP 502 |
+| 影视 | 全站聚合-全能版（壳子专属） | media | media URL failed: 127.0.0.1:10011: timed out after 25s |
 | 影视 | 茶杯狐 | media | all 3 lines failed: 蝴蝶专线: media URL returned HTTP 403; 线路2: media URL returned HTTP 404; 相关推荐: media URL returned HTTP 4 |
 | 影视 | 暴风资源18 | media | media URL returned HTTP 404 |
 | 影视 | 4K-AV | home | home/category empty; upstream network request failed: PY_HTTP_FAILED 4k-av.com HTTPSConnectionPool(host='4k-av.com', por |
@@ -116,8 +119,9 @@ yingxia-sources/
 | 影视 | 播剧网 | media | all 3 lines failed: 播剧蓝光: media URL returned HTTP 403; 播剧专线: media URL returned HTTP 403; 高清-3: media URL returned HTTP  |
 | 影视 | 搜剧AI | all-empty | home/category empty and search found nothing (searchable=1) |
 | 影视 | 最爱影院 | detail | detail returned no list |
-| 动漫 | 樱花动漫 | media | media URL returned HTTP 404 |
-| 动漫 | MX动漫 | media | all 3 lines failed: 高清: media URL returned HTTP 403; 非凡: media URL returned HTTP 403; 量子: media URL returned HTTP 404 |
+| 动漫 | 樱花动漫 | media | media URL returned HTTP 403 |
+| 短剧 | 红果_4K融合版 | media | all 3 lines failed: 全季连播·超清: media URL returned HTTP 502; 第十六季·超清: media URL returned HTTP 502; 第十六季·高清: media URL retur |
+| 短剧 | 红果短剧 | media | all 3 lines failed: 全季连播 2092集: media URL returned HTTP 500; 第十六季 超清: media URL returned HTTP 500; 第一季 超清: media URL ret |
 | 小说 | 275听书 | media | media URL failed: audio.xmcdn.com: UND_ERR_SOCKET |
 | 小说 | 易听书 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED www.yitingshu.com HTTPSConnectionPool(host='www.yit |
 

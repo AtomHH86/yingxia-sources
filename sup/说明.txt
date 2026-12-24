@@ -1,7 +1,7 @@
 映匣 · Sup（sup）
 ================================================
-生成时间：2026-12-24 14:18
-点播源数量：11　直播列表：1　已隐藏：5
+生成时间：2026-12-24 17:55
+点播源数量：10　直播列表：1　已隐藏：6
 
 一、订阅地址
 ------------------------------------------------
@@ -11,11 +11,10 @@
 二、文件
 ------------------------------------------------
   SupJAV                    supjav.yxjs         14.7 KB   
-  MissAV                    missav.yxjs         12.6 KB   
   AVJB18                    avjb18.yxpy         13.8 KB   
   InsAV                     insav.yxjs          9.9 KB    ← 加密脚本 .yxjs，仅映匣可解
   黑桃短剧                  heitao.yxjs         11.6 KB   
-  ASMRMoon                  asmrmoon.yxpy       6.7 KB    ← ASMR 音声站（AList），按成人优先归 Sup
+  半糖直播18                bantang18.yxpy      33.4 KB   ← 成人直播形态，按成人优先归 Sup
   JavCosmos                 javcosmos.yxpy      14.7 KB   ← JAV 目录站（javcosmos.com）；优先 R2 直连 MP4，回退 HLS
   ASMR音声                  asmr-audio.yxjs     6.2 KB    ← 现成加密脚本 .yxjs，仅映匣可解；按成人优先归 Sup
   TwiXive18                 twixive18.yxpy      11.2 KB   ← 推特成人视频，按成人优先归 Sup
@@ -26,11 +25,10 @@
 注意
 ------------------------------------------------
   - SupJAV：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - MissAV：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - AVJB18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - InsAV：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 黑桃短剧：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - ASMRMoon：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
+  - 半糖直播18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - JavCosmos：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - ASMR音声：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - TwiXive18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
@@ -40,10 +38,11 @@
 
 已隐藏（自动检测失败，下次检测通过自动恢复显示）
 ------------------------------------------------
+  - MissAV（missav.yxjs）：home Error: 站点触发 Cloudflare 验证：阅读代理也没能取回页面。请换一个出口网络，或在源设置填写 cf_clearance Cookie 与对应 User-Agent（它会绑定 IP 并很快过期）
   - MissAV18（missav18.yxpy）：all-empty home/category empty and search found nothing (searchable=1)
-  - 半糖直播18（bantang18.yxpy）：media media URL returned HTTP 403
   - 9Sex（9sex.yxpy）：all-empty home/category empty and search found nothing (searchable=1)
   - aman漫画（aman.yxpy）：home home/category empty; upstream network request failed: PY_HTTP_FAILED aman3.org HTTPSConnectionPool(host='aman3.org', port=443): Max retries exceeded with url: /
+  - ASMRMoon（asmrmoon.yxpy）：play no single http url: ""; plugin: 取播放地址失败
   - Twitter精选（twitter-jingxuan.yxpy）：all-empty home/category empty and search found nothing (searchable=1)
 
 通用说明
