@@ -1,6 +1,6 @@
 映匣 · Sup（sup）
 ================================================
-生成时间：2026-12-24 12:05
+生成时间：2026-12-24 13:58
 点播源数量：11　直播列表：1　已隐藏：5
 
 一、订阅地址
@@ -16,7 +16,7 @@
   InsAV                     insav.yxjs          9.9 KB    ← 加密脚本 .yxjs，仅映匣可解
   黑桃短剧                  heitao.yxjs         11.6 KB   
   ASMRMoon                  asmrmoon.yxpy       6.7 KB    ← ASMR 音声站（AList），按成人优先归 Sup
-  JavCosmos                 javcosmos.yxpy      14.4 KB   ← JAV 目录站（javcosmos.com）；优先 R2 直连 MP4，回退 HLS
+  JavCosmos                 javcosmos.yxpy      14.5 KB   ← JAV 目录站（javcosmos.com）；优先 R2 直连 MP4，回退 HLS
   ASMR音声                  asmr-audio.yxjs     6.2 KB    ← 现成加密脚本 .yxjs，仅映匣可解；按成人优先归 Sup
   TwiXive18                 twixive18.yxpy      11.2 KB   ← 推特成人视频，按成人优先归 Sup
   汤头条18                  tangtoutiao18.yxpy  7.1 KB    ← 按成人优先归 Sup
