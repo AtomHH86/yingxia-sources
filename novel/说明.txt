@@ -1,6 +1,6 @@
 映匣 · 小说（novel）
 ================================================
-生成时间：2026-12-25 09:19
+生成时间：2026-12-25 11:01
 点播源数量：6　直播列表：0　已隐藏：2
 
 一、订阅地址
@@ -34,7 +34,7 @@
 已隐藏（自动检测失败，下次检测通过自动恢复显示）
 ------------------------------------------------
   - 275听书（275tingshu.yxpy）：media media URL failed: audio.xmcdn.com: UND_ERR_SOCKET
-  - 易听书（yitingshu.yxpy）：home home/category empty; upstream network request failed: PY_HTTP_FAILED www.yitingshu.com HTTPSConnectionPool(host='www.yitingshu.com', port=443): Read timed out. 
+  - 易听书（yitingshu.yxpy）：home home/category empty; upstream network request failed: PY_HTTP_FAILED www.yitingshu.com HTTPSConnectionPool(host='www.yitingshu.com', port=443): Max retries exce
 
 通用说明
 ------------------------------------------------

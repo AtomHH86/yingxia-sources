@@ -22,10 +22,10 @@
       "ext": {}
     },
     {
-      "key": "zuiai-yingyuan",
-      "name": "最爱影院",
+      "key": "ruyi",
+      "name": "如意资源",
       "type": 3,
-      "api": "./zuiai-yingyuan.yxpy",
+      "api": "./ruyi.yxjs",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

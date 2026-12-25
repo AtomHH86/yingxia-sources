@@ -1,6 +1,6 @@
 映匣 · 短剧（drama）
 ================================================
-生成时间：2026-12-25 09:19
+生成时间：2026-12-25 11:00
 点播源数量：2　直播列表：0　已隐藏：2
 
 一、订阅地址
@@ -21,8 +21,8 @@
 
 已隐藏（自动检测失败，下次检测通过自动恢复显示）
 ------------------------------------------------
-  - 红果_4K融合版（hongguo.yxpy）：media all 3 lines failed: 全季连播·超清: media URL returned HTTP 502; 第十六季·超清: media URL returned HTTP 502; 第十六季·高清: media URL returned HTTP 502
-  - 红果短剧（hongguo-duanju.yxpy）：media all 3 lines failed: 全季连播 2092集: media URL returned HTTP 500; 第十六季 超清: media URL returned HTTP 500; 第一季 超清: media URL returned HTTP 500
+  - 红果_4K融合版（hongguo.yxpy）：media all 3 lines failed: 超清: media URL returned HTTP 502; 高清: media URL returned HTTP 502; 标准: media URL returned HTTP 502
+  - 红果短剧（hongguo-duanju.yxpy）：media all 3 lines failed: 原画: media URL returned HTTP 500; 蓝光: media URL returned HTTP 500; 超清: media URL returned HTTP 500
 
 通用说明
 ------------------------------------------------

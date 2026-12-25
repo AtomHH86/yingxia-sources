@@ -22,16 +22,6 @@
       "ext": {}
     },
     {
-      "key": "avjb18",
-      "name": "AVJB18",
-      "type": 3,
-      "api": "./avjb18.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
       "key": "insav",
       "name": "InsAV",
       "type": 3,
@@ -46,16 +36,6 @@
       "name": "黑桃短剧",
       "type": 3,
       "api": "./heitao.yxjs",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
-      "key": "bantang18",
-      "name": "半糖直播18",
-      "type": 3,
-      "api": "./bantang18.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -116,6 +96,16 @@
       "name": "GetAV",
       "type": 3,
       "api": "./getav.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "huangdou-duanju",
+      "name": "黄豆短剧",
+      "type": 3,
+      "api": "./huangdou-duanju.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
