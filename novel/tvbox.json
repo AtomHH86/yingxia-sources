@@ -30,6 +30,36 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "tingshuwang",
+      "name": "听书网",
+      "type": 3,
+      "api": "./tingshuwang.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "pingshu5",
+      "name": "单田芳评书网",
+      "type": 3,
+      "api": "./pingshu5.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "vbus",
+      "name": "声音巴士",
+      "type": 3,
+      "api": "./vbus.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [],

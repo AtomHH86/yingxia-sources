@@ -2,6 +2,16 @@
   "name": "映匣 · 影视",
   "sites": [
     {
+      "key": "chabeihu",
+      "name": "茶杯狐",
+      "type": 3,
+      "api": "./chabeihu.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
       "key": "hudie18",
       "name": "蝴蝶影院18",
       "type": 3,
@@ -12,10 +22,10 @@
       "ext": {}
     },
     {
-      "key": "ruyi",
-      "name": "如意资源",
+      "key": "zuiai-yingyuan",
+      "name": "最爱影院",
       "type": 3,
-      "api": "./ruyi.yxjs",
+      "api": "./zuiai-yingyuan.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

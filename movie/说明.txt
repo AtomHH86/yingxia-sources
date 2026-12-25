@@ -1,7 +1,7 @@
 映匣 · 影视（movie）
 ================================================
-生成时间：2026-12-24 17:55
-点播源数量：3　直播列表：0　已隐藏：9
+生成时间：2026-12-25 09:19
+点播源数量：4　直播列表：0　已隐藏：8
 
 一、订阅地址
 ------------------------------------------------
@@ -10,28 +10,29 @@
 
 二、文件
 ------------------------------------------------
+  茶杯狐                    chabeihu.yxpy       7.9 KB    
   蝴蝶影院18                hudie18.yxpy        9.7 KB    
-  如意资源                  ruyi.yxjs           3.0 KB    ← 自写苹果 CMS 源，只保留可直链播放的 m3u8 线路
+  最爱影院                  zuiai-yingyuan.yxpy 5.7 KB    
   官方聚合                  guanfang-juhe.yxpy  30.6 KB   ← 爱奇艺/芒果/B站/腾讯/优酷官方接口聚合
 
 注意
 ------------------------------------------------
+  - 茶杯狐：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 蝴蝶影院18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - 如意资源：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
+  - 最爱影院：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 官方聚合：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 本分类的 js/py 已在发布仓库加密为 yxjs/yxpy；明文原件只保留在本机 源/ 收件夹，要修改请改原件后重新运行 sync-sources.sh。
 
 已隐藏（自动检测失败，下次检测通过自动恢复显示）
 ------------------------------------------------
-  - 全站聚合（优化版+全季连播）（quanzhanhe.yxpy）：media media URL returned HTTP 502
+  - 全站聚合（优化版+全季连播）（quanzhanhe.yxpy）：media media URL failed: 127.0.0.1:10010: timed out after 25s
   - 全站聚合-全能版（壳子专属）（quanzhanqn.yxpy）：media media URL failed: 127.0.0.1:10011: timed out after 25s
-  - 茶杯狐（chabeihu.yxpy）：media all 3 lines failed: 蝴蝶专线: media URL returned HTTP 403; 线路2: media URL returned HTTP 404; 相关推荐: media URL returned HTTP 403
   - 暴风资源18（baofeng18.yxpy）：media media URL returned HTTP 404
   - 4K-AV（4kav.yxpy）：home home/category empty; upstream network request failed: PY_HTTP_FAILED 4k-av.com HTTPSConnectionPool(host='4k-av.com', port=443): Max retries exceeded with url: /
+  - 如意资源（ruyi.yxjs）：media media URL returned HTTP 403
   - 荐片（jianpian.yxpy）：media all 3 lines failed: CZ线路: media URL returned HTTP 451; TT线路: media URL returned HTTP 403; XL线路: media URL failed: play.xluuss.com: ERR_HTTP2_STREAM_ERROR
   - 播剧网（bojuwang.yxpy）：media all 3 lines failed: 播剧蓝光: media URL returned HTTP 403; 播剧专线: media URL returned HTTP 403; 高清-3: media URL returned HTTP 403
   - 搜剧AI（soujuai.yxpy）：all-empty home/category empty and search found nothing (searchable=1)
-  - 最爱影院（zuiai-yingyuan.yxpy）：detail detail returned no list
 
 通用说明
 ------------------------------------------------
