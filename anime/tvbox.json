@@ -2,10 +2,10 @@
   "name": "映匣 · 动漫",
   "sites": [
     {
-      "key": "xifan",
-      "name": "稀饭动漫",
+      "key": "sakura",
+      "name": "樱花动漫",
       "type": 3,
-      "api": "./xifan.yxjs",
+      "api": "./sakura.yxjs",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

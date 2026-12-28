@@ -25,8 +25,8 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 
 | 分类 | 订阅地址 | 内容 |
 | --- | --- | --- |
-| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧、半糖直播18、9Sex、aman漫画、ASMRMoon、JavCosmos、ASMR音声、TwiXive18、汤头条18、Twitter精选、GetAV、腾迅影视、黄豆短剧，另含成人 IPTV 列表 |
-| 影视 | `https://atomhh86.github.io/yingxia-sources/movie/tvbox.json` | 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、如意资源、荐片、播剧网、搜剧AI、最爱影院、官方聚合、找剧AI |
+| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧、半糖直播18、9Sex、aman漫画、ASMRMoon、JavCosmos、ASMR音声、TwiXive18、汤头条18、Twitter精选、GetAV、GetAV18、UAA有爱爱18、TheXXX18、腾迅影视、黄豆短剧，另含成人 IPTV 列表 |
+| 影视 | `https://atomhh86.github.io/yingxia-sources/movie/tvbox.json` | 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、如意资源、荐片、播剧网、搜剧AI、最爱影院、官方聚合、找剧AI、LibVIO |
 | 动漫 | `https://atomhh86.github.io/yingxia-sources/anime/tvbox.json` | 稀饭、樱花、MX、MuteFun、哈密瓜、爱站动漫 |
 | 短剧 | `https://atomhh86.github.io/yingxia-sources/drama/tvbox.json` | 红果4K、红果短剧、红果弹幕版、短剧聚合八合一 |
 | 音乐 | `https://atomhh86.github.io/yingxia-sources/music/tvbox.json` | 全网音乐、明明音乐、Spotify、网易云、酷狗、酷我、咪咕、聚合音乐、萨摩耶音乐、飞鸟音乐 |
@@ -100,29 +100,36 @@ yingxia-sources/
 - 需要 Cookie / 登录的源（如玩偶）命令行无法代测，始终显示。
 - 检测走本机网络出口，可能受地区限制出现假失败；被隐藏的源可以在下次更新自动恢复，或临时用 `--skip-health` 沿用上次状态。
 
-本次检测隐藏（21 个）：
+本次检测隐藏（28 个）：
 
 | 分类 | 名称 | 失败阶段 | 原因 |
 | --- | --- | --- | --- |
+| Sup | MissAV | home | Error: 站点触发 Cloudflare 验证：阅读代理也没能取回页面。请换一个出口网络，或在源设置填写 cf_clearance Cookie 与对应 User-Agent（它会绑定 IP 并很快过期） |
 | Sup | MissAV18 | all-empty | home/category empty and search found nothing (searchable=1) |
-| Sup | AVJB18 | play | no single http url: "undefined"; plugin: 该视频为付费内容，需金币解锁，请登录后观看 |
+| Sup | 黑桃短剧 | all-empty | home/category empty and search found nothing (searchable=1) |
 | Sup | 半糖直播18 | media | media URL returned HTTP 403 |
 | Sup | 9Sex | all-empty | home/category empty and search found nothing (searchable=1) |
 | Sup | aman漫画 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED aman3.org HTTPSConnectionPool(host='aman3.org', por |
 | Sup | Twitter精选 | all-empty | home/category empty and search found nothing (searchable=1) |
 | Sup | 腾迅影视 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED 78vc9ew4.niu16.top HTTPSConnectionPool(host='78vc9e |
+| Sup | GetAV18 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED getav.me HTTPSConnectionPool(host='getav.me', port= |
+| Sup | UAA有爱爱18 | home | RuntimeError: 站方请求失败，请稍后重试或更换主站节点：SSLError: TLS verification failed |
+| Sup | TheXXX18 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED xxxsp.sbs HTTPSConnectionPool(host='xxxsp.sbs', por |
 | 影视 | 全站聚合（优化版+全季连播） | media | media URL returned HTTP 502 |
 | 影视 | 全站聚合-全能版（壳子专属） | media | media URL failed: 127.0.0.1:10011: timed out after 25s |
+| 影视 | 茶杯狐 | media | all 3 lines failed: 蝴蝶专线: media URL returned HTTP 403; 线路2: media URL returned HTTP 404; 相关推荐: media URL returned HTTP 4 |
 | 影视 | 暴风资源18 | media | media URL returned HTTP 404 |
 | 影视 | 4K-AV | home | home/category empty; upstream network request failed: PY_HTTP_FAILED 4k-av.com HTTPSConnectionPool(host='4k-av.com', por |
+| 影视 | 如意资源 | media | media URL returned HTTP 504 |
 | 影视 | 荐片 | media | all 3 lines failed: CZ线路: media URL returned HTTP 451; TT线路: media URL returned HTTP 403; XL线路: media URL failed: play.x |
-| 影视 | 播剧网 | media | all 3 lines failed: 播剧蓝光: media URL returned HTTP 403; 播剧专线: media URL returned HTTP 403; 高清-3: media URL returned HTTP  |
+| 影视 | 播剧网 | media | all 3 lines failed: 播剧蓝光: media URL returned HTTP 403; 高清-1: media URL returned HTTP 403; 高清-2: media URL returned HTTP  |
 | 影视 | 搜剧AI | all-empty | home/category empty and search found nothing (searchable=1) |
 | 影视 | 最爱影院 | detail | detail returned no list |
 | 影视 | 找剧AI | home | home/category empty and search found nothing (search error: RuntimeError: HTTP 403) |
-| 动漫 | 樱花动漫 | media | media URL returned HTTP 404 |
-| 短剧 | 红果_4K融合版 | media | all 3 lines failed: 超清: media URL returned HTTP 502; 高清: media URL returned HTTP 502; 标准: media URL returned HTTP 502 |
-| 短剧 | 红果短剧 | media | all 3 lines failed: 原画: media URL returned HTTP 500; 蓝光: media URL returned HTTP 500; 超清: media URL returned HTTP 500 |
+| 影视 | LibVIO | all-empty | home/category empty and search found nothing (searchable=1) |
+| 动漫 | 稀饭动漫 | play | no single http url: ""; plugin: 取流接口 HTTP 429（episode_id=355691） |
+| 短剧 | 红果_4K融合版 | media | all 3 lines failed: 全季连播·超清: media URL returned HTTP 502; 第四季·超清: media URL returned HTTP 502; 第四季·高清: media URL returne |
+| 短剧 | 红果短剧 | media | all 3 lines failed: 全季连播 593集: media URL returned HTTP 500; 第四季 超清: media URL returned HTTP 500; 第一季 超清: media URL retur |
 | 小说 | 275听书 | media | media URL failed: audio.xmcdn.com: UND_ERR_SOCKET |
 | 小说 | 易听书 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED www.yitingshu.com HTTPSConnectionPool(host='www.yit |
 
